@@ -1,1 +1,0 @@
-# wireops-studio
