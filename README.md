@@ -186,7 +186,7 @@ No `npm install`, no Docker daemon required to design, no build step. Just open 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/wireops-studio.git
+git clone https://github.com/<HackerO112>/wireops-studio.git
 cd wireops-studio
 
 # 2. Launch directly in your browser (100% offline)
@@ -203,7 +203,7 @@ python3 tests/verify_app.py
 ## Deploy Free on GitHub Pages
 
 <details>
-<summary><b>🚀 Host Your Own Live Demo at $0 / ₹0 in 60 Seconds (Click to Expand)</b></summary>
+<summary><b>🚀 Host  Own Live Demo at $0 / ₹0 in 60 Seconds (Click to Expand)</b></summary>
 <br/>
 
 1. Create a new public repository on GitHub (e.g., `wireops-studio`).
@@ -211,7 +211,7 @@ python3 tests/verify_app.py
 3. Open your repository **Settings → Pages**.
 4. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 5. Select **`main`** branch and **`/ (root)`**, then click **Save**.
-6. Within ~30 seconds, your live studio goes online at `https://<your-username>.github.io/wireops-studio/`!
+6. Within ~30 seconds, your live studio goes online at `https://<HackerO112>.github.io/wireops-studio/`!
 
 > [!NOTE]
 > The included `.nojekyll` file ensures GitHub Pages serves `index.html` and `assets/` instantaneously without Jekyll processing overhead.
